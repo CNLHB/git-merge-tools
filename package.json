@@ -1,0 +1,15 @@
+{
+  "name": "git-merge-helper",
+  "version": "1.0.0",
+  "description": "快速将当前分支合并到 alpha/beta 并返回",
+  "bin": {
+    "git-merge": "./bin/git-merge.js"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["git", "merge", "branch", "workflow"],
+  "author": "",
+  "license": "MIT"
+}
